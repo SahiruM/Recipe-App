@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "522066503814",
+    "project_id": "hci-group-project-d0d46",
+    "storage_bucket": "hci-group-project-d0d46.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522066503814:android:17bfdd7eab0525931e8907",
+        "android_client_info": {
+          "package_name": "com.example.recipeapp__3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPGn78xF0S6Myf3SglFF80M_H-c0Vq9NY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
